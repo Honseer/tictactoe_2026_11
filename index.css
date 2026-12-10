@@ -1,10 +1,18 @@
-.jatekter{
-margin:auto;
-display:grid;
-grid-template-columns: repeat(3, 10vw);
-grid-template-rows: repeat(3, 10vw);
-}
 main{
     max-width: 1000px;
     margin:auto;
+}
+
+#jatekter{
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(3, 10vw);
+    grid-template-rows: repeat(3, 10vw);
+    max-width: 100px;
+}
+
+#jatekter div{
+    aspect-ratio: 1/1;
+    border: 1px solid black;
+    border-radius: 1px;
 }
