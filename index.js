@@ -1,4 +1,5 @@
 const mezo = document.querySelectorAll("#jatekter .koc")
+const ujgomb = document.getElementById("ujjatek")
 
 let jatekosok = 0
 let xoLista = ["_", "_", "_", "_", "_", "_", "_", "_", "_"]
@@ -18,3 +19,11 @@ for(let i = 0; i < mezo.length; i++) {
     console.log(xoLista);
     })
 }
+
+ujgomb.addEventListener("click", function(){
+    for(let i = 0; i < mezo.length; i++){
+        mezo[i].textContent = ""
+        jatekosok = 0
+        xoLista = ["_", "_", "_", "_", "_", "_", "_", "_", "_"]
+    }
+})
